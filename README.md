@@ -28,7 +28,7 @@ Python/MATLAB pipeline on 284 ADNI participants: Morlet wavelet transform on 100
 **Workflow:** Git · Jupyter
 
 #### 🌍 Languages
-Persian (native) · English (fluent) · Italian (B1, studying for B2)
+Persian (native) · English (fluent) · Italian (B2)
 
 #### 📫 Contact
 [LinkedIn](https://www.linkedin.com/in/zohreh-taghibakhshi/) · zbakhshi88@gmail.com
